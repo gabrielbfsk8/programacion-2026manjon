@@ -1,3 +1,3 @@
-Compilación de ejercicios hechos en 2° BACH del IES Padre Manjón en la asignatura de Programación y Computación.
+Compilación de ejercicios hechos en 2° BACH del IES Padre Manjón en la asignatura de Programación y Computación (JAVA).
 
-Curso 2026-27
+Primera evaluación del curso 2026-27
